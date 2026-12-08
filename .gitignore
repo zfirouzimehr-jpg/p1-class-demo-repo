@@ -8,3 +8,5 @@ __pycache__/
 
 # The log of replies that assistant.py writes while you test
 chat_log.jsonl
+
+chat_log.jsonl
