@@ -21,18 +21,25 @@ RUNS = 3  # how many times to ask each question, because replies vary
 
 # ---------- Part 1: the two system prompts ----------
 # A is what you have now. B is A with ONE change.
-SYSTEM_PROMPT_A = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT_A = """You are my career coach to assist someone with 15 years of 
+experince and currently manager to land a new job and 
+helping me with resume building and job applications
+answer me short in bullets maximum of 5 bullet points
+also dont use AI tone response, make it more humanoid and authentic
+also find me job titles"""
 
-SYSTEM_PROMPT_B = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences.
-Always end with a follow-up question."""
+SYSTEM_PROMPT_B = """You are my career coach to assist someone with 15 years of 
+experince and currently manager in banking and fintech to land a new job and 
+helping me with resume building and job applications
+answer me short in bullets maximum of 5 bullet points
+also dont use AI tone response, make it more humanoid and authentic
+also find me job titles"""
 
 # ---------- Part 2: the test inputs ----------
 # The messages a visitor might send. Both prompts get the same ones.
 TEST_INPUTS = [
-    "What's the best way to learn to code?",
-    "I'm having a bad day.",
+    "",
+    "",
 ]
 
 # Read the key, address and model from the .env file, the same way your app does.
