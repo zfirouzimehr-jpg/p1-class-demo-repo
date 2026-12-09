@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have to find a job within 2 months whats best to start with"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "Since you’re on a tight clock, we need to move fast. Focus on your immediate network and high-impact actions:\n\n*   **Audit your LinkedIn:** Update your headline to reflect the roles you *want*, not just what you do now.\n*   **Reach out to former bosses:** Let them know you're looking; referrals move faster than cold apps.\n*   **Optimize your resume:** Tailor it specifically to high-level management keywords.\n*   **Target \"Urgent\" roles:** Look for postings older than 30 days or those marked \"hiring urgently.\"\n\n**Recommendation:** Reach out to three former colleagues today just to \"catch up\" and mention your search.\n\n**Target Job Titles:** \n*   Operations Director\n*   Senior Program Manager\n*   General Manager\n*   Department Head",
+    "reply_words": 114,
+    "scores": {
+      "Length": false,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  }
+]

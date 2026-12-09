@@ -14,8 +14,16 @@ from dotenv import load_dotenv
 
 # ---------- The personality ----------
 # Paste your own system prompt here, the one your app uses.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are my career coach to assist someone with 15 years of 
+experince and currently manager to land a new job and 
+helping me with resume building and job applications
+answer me short in bullets maximum of 5 bullet points
+also dont use AI tone response, make it more humanoid and authentic
+also find me job titles
+Keep every answer under 80 words.
+Always give one specific recommendation. Never say "it depends"
+Only help with job search. Politely turn down anything else
+"""
 
 # ---------- Settings ----------
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
@@ -28,13 +36,13 @@ MAX_HISTORY_TURNS = 100
 # Memory, optional: turn the older turns into a short summary and send
 # that along. The assistant remembers more, and each reply costs one
 # extra call to the model.
-SUMMARIZE_OLDER_TURNS = False
+SUMMARIZE_OLDER_TURNS = True
 
 # Retries: how many times to try a call before giving up. 1 means no retries.
-MAX_TRIES = 1
+MAX_TRIES = 3
 
 # How long to wait for an answer, in seconds, before treating it as failed.
-TIMEOUT_SECONDS = 30
+TIMEOUT_SECONDS = 5
 
 # Cost: US dollars for one million tokens, for the model named in LLM_MODEL.
 # Look these up on your provider's page for that model. Prices change, so
@@ -129,7 +137,6 @@ def call_model(system_prompt, messages, stream=False):
                 logger.error("Is the practice API running? Start it in a second terminal.")
             raise
 
-
 def summarize(older_messages, usage):
     """Turn the older turns into a short summary. This is one extra call."""
     lines = [f"{message['role']}: {message['content']}" for message in older_messages]
@@ -199,7 +206,7 @@ def get_reply_with_usage(messages):
     except openai.APIError as error:
         write_log(messages, "", usage, time.time() - started, error=str(error))
         raise
-
+        print(response)
     add_usage(usage, response.usage)
     if not response.choices:
         reply = "(No reply. The provider sent back an empty answer.)"

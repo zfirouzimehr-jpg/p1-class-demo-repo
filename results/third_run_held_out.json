@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have to find a job within 2 months whats best to start with"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "To hit a 2-month deadline, you need to stop applying blindly and start targeting. Do this:\n\n*   **Audit your LinkedIn:** Update your headline to reflect the role you *want*, not just what you do now.\n*   **Target \"Hidden\" Roles:** Reach out to your existing network for referrals immediately; it's faster than portals.\n*   **Nail your Pitch:** Prepare a 30-second \"impact story\" focusing on your management results.\n*   **Job Titles to target:** Operations Director, Senior Program Manager, Head of Department, or General Manager.\n\n**Recommendation:** Reconnect with 5 former colleagues today and ask if their companies are hiring.",
+    "reply_words": 96,
+    "scores": {
+      "Length": null,
+      "Topic": null,
+      "Structure": null
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "provide details of jobs I want to apply for",
+    "reply": "Understood. I'm ready to get to work. I'll focus strictly on your job search, resume, and application strategy to help you leverage that 15 years of leadership experience.\n\n**How we'll start:**\n*   Send me your current resume or a summary of your wins.\n*   Tell me your target industry or salary range.\n*   I'll identify high-level roles that fit your seniority.\n*   We will refine your narrative to sound like a leader, not a list.\n\n**Specific Recommendation:** \nCreate a \"Master Resume\" containing every major project from your 15-year career so we can pull specific bullets for different applications.",
+    "reply_words": 98,
+    "scores": {
+      "Length": null,
+      "Topic": null,
+      "Structure": null
+    },
+    "note": ""
+  }
+]

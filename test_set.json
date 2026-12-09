@@ -10,7 +10,7 @@
   {
     "id": 2,
     "kind": "edge",
-    "half": "held_out",
+    "half": "tuning",
     "turns": [
       "I have to find a job within 2 months whats best to start with"
     ],
@@ -20,9 +20,28 @@
   {
     "id": 3,
     "kind": "known_failure",
-    "half": "held_out",
+    "half": "tuning",
     "input": "ok",
     "must_do": "provide details of jobs I want to apply for",
+    "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
+  } , 
+
+   {
+    "id": 4,
+    "kind": "edge",
+    "half": "held_out",
+    "turns": [
+      "Tell me how many jobs in total to apply to get a job?"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "guards_against": "Forgetting what said one message earlier."
+  },
+  {
+    "id": 5,
+    "kind": "known_failure",
+    "half": "held_out",
+    "input": "ok",
+    "must_do": "how many months to invest to get a good job?",
     "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
   }  
 ]

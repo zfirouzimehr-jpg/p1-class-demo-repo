@@ -28,11 +28,11 @@ CRITERIA = [
 ]
 
 # ---------- You don't need to change anything below this line ----------
-STARTER_CRITERIA = ["criterion 1", "criterion 2", "criterion 3"]
+STARTER_CRITERIA = ["criterian 1", "criterian 2", "criterian 3"]
 KINDS = ["typical", "edge", "known_failure"]
 HALVES = ["tuning", "held_out"]
-STARTER_INPUTS = ["How many hours should I study for a stats midterm?", "ok"]
-STARTER_TURNS = [["I have a chemistry exam on Friday.", "What should I do tonight?"]]
+STARTER_INPUTS = ["What types of jobs I have to search for", "ok"]
+STARTER_TURNS = [["I have to find a job within 2 months whats best to start with", "What should I do tonight?"]]
 
 if len(sys.argv) != 3:
     sys.exit("Use it like this: python run_tests.py held_out baseline")

@@ -26,17 +26,17 @@ Only help with job search. Politely turn down anything else
 """
 
 # ---------- Settings ----------
-MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
+MAX_REPLY_TOKENS = 200  # the longest reply allowed, in tokens
 
 # Memory: how many past turns the model gets to see. One turn is one
 # visitor message plus the reply to it. Older turns are not sent.
 # 100 is more than a chat can reach, so at 100 nothing is left out.
-MAX_HISTORY_TURNS = 100
+MAX_HISTORY_TURNS = 3
 
 # Memory, optional: turn the older turns into a short summary and send
 # that along. The assistant remembers more, and each reply costs one
 # extra call to the model.
-SUMMARIZE_OLDER_TURNS = True
+SUMMARIZE_OLDER_TURNS = False
 
 # Retries: how many times to try a call before giving up. 1 means no retries.
 MAX_TRIES = 3
@@ -51,7 +51,7 @@ PRICE_PER_MILLION_INPUT_TOKENS = 0.0
 PRICE_PER_MILLION_OUTPUT_TOKENS = 0.0
 
 # Streaming: show the reply word by word while the model writes it.
-STREAM_REPLIES = False
+STREAM_REPLIES = True
 
 # Log: every reply is added to this file as one line. Set it to "" to turn it off.
 LOG_FILE = "chat_log.jsonl"

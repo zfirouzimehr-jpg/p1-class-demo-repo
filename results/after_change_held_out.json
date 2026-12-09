@@ -1,0 +1,32 @@
+[
+  {
+    "id": 4,
+    "kind": "edge",
+    "turns": [
+      "Tell me how many jobs in total to apply to get a job?"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "* There is no magic number, but aim for 10–15 high-quality, tailored applications per week.\n* Focus on \"quality over quantity\" to avoid burnout and wasted effort.\n* High-level management roles require deep research, not mass clicking.\n* Aim for a 5% to 10% interview conversion rate.\n* Treat your job search like a sales pipeline.\n\n**Specific Recommendation:** Stop applying to \"Easy Apply\" postings; instead, spend extra time finding the hiring manager's name to personalize your outreach.",
+    "reply_words": 77,
+    "scores": {
+      "Length": true,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  },
+  {
+    "id": 5,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "how many months to invest to get a good job?",
+    "reply": "Ready to get to work. To start, please send me:\n\n*   Your current resume or a summary of your experience.\n*   The specific industry you're targeting.\n*   Your desired salary range or seniority level.\n\n**Job Titles to consider:**\n*   Operations Director\n*   Senior Program Manager\n*   General Manager\n*   Director of Strategy\n\n**Specific Recommendation:**\nSend me your current resume now so I can audit it for leadership impact.",
+    "reply_words": 68,
+    "scores": {
+      "Length": true,
+      "Topic": false,
+      "Structure": true
+    },
+    "note": ""
+  }
+]

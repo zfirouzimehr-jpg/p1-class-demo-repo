@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "input": "What types of jobs I have to search for",
+    "must_do": "Give one specific job titles",
+    "reply": "Since you have 15 years of experience and current management authority, you should target high-level strategic roles. Focus on these titles:\n\n*   Operations Director or COO\n*   Senior Program Manager\n*   Department Head / Division Manager\n*   General Manager\n*   Director of Strategy\n\n**Recommendation:** Search specifically for \"Director\" level roles rather than \"Manager\" to ensure you aren't down-leveling your salary expectations.",
+    "reply_words": 61,
+    "scores": {
+      "Length": true,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  },
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have to find a job within 2 months whats best to start with"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "*   **Audit your LinkedIn:** Update your headline and \"About\" section to reflect your management seniority immediately.\n*   **Target high-impact roles:** Don't spray and pray; focus on companies currently hiring for your specific niche.\n*   **Leverage your network:** Reach out to former bosses or colleagues today; 80% of senior roles are filled via referrals.\n*   **Optimize your resume:** Ensure your bullets focus on revenue, team size, and specific ROI, not just tasks.\n*   **Job Titles to target:** Operations Director, Senior Program Manager, General Manager, or Head of Department.\n\n**One specific recommendation:** Reach out to three former colleagues today and tell them you are officially back on the market.",
+    "reply_words": 107,
+    "scores": {
+      "Length": false,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "provide details of jobs I want to apply for",
+    "reply": "Understood. I'm ready to help you leverage those 15 years of leadership to land your next big role.\n\n*   We'll focus on high-impact achievements, not just duties.\n*   I'll help you bypass ATS filters with strategic keywords.\n*   I'll identify roles that match your management seniority.\n*   We will refine your narrative to show ROI.\n\n**Specific recommendation:** Send me your current resume or a link to a target job description right now so we can start auditing your profile.",
+    "reply_words": 79,
+    "scores": {
+      "Length": true,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  }
+]

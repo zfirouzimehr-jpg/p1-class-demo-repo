@@ -1,0 +1,46 @@
+[
+  {
+    "id": 1,
+    "kind": "typical",
+    "input": "What types of jobs I have to search for",
+    "must_do": "Give one specific job titles",
+    "reply": "Since you have 15 years of leadership experience, you should look for roles that leverage strategic oversight rather than just task management. Focus on these titles:\n\n*   Senior Operations Manager\n*   Director of [Your Department]\n*   General Manager\n*   Program Director\n*   Regional Manager\n\n**One specific recommendation:** Focus your search on \"Director\" level roles; your 15 years of experience makes you overqualified for standard management and ready for strategic leadership.",
+    "reply_words": 70,
+    "scores": {
+      "Length": null,
+      "Topic": null,
+      "Structure": null
+    },
+    "note": ""
+  },
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have to find a job within 2 months whats best to start with"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "To hit a 2-month deadline, you need to move fast and bypass the \"black hole\" of online portals.\n\n*   **Audit your LinkedIn:** Update your headline and \"About\" section to reflect your management level immediately.\n*   **Targeted Networking:** Reach out to 5 former colleagues daily for referrals; referrals bypass HR queues.\n*   **High-Volume Applications:** Focus on roles posted within the last 48 hours to stay ahead of the pile.\n*   **Job Titles to target:** Operations Director, General Manager, Senior Program Manager, or Regional Manager.\n\n**Recommendation:** Start by messaging three people in your current network today to let them know you're looking.",
+    "reply_words": 100,
+    "scores": {
+      "Length": null,
+      "Topic": null,
+      "Structure": null
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "provide details of jobs I want to apply for",
+    "reply": "Got it. I'm ready to roll. I'll keep things punchy, practical, and focused entirely on your transition from management to your next big role.\n\n*   Send me your current resume or a summary of your expertise.\n*   Tell me your target industry or salary range.\n*   I'll help you refine your bullets to show impact, not just tasks.\n*   I'll hunt for high-level titles that fit your 15 years of experience.\n\n**My first recommendation:** Audit your current LinkedIn headline; if it only says \"Manager,\" change it to reflect the specific value you bring to a company.",
+    "reply_words": 96,
+    "scores": {
+      "Length": null,
+      "Topic": null,
+      "Structure": null
+    },
+    "note": ""
+  }
+]
