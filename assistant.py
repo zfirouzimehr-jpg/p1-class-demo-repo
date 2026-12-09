@@ -14,11 +14,16 @@ from dotenv import load_dotenv
 
 # ---------- The personality ----------
 # Paste your own system prompt here, the one your app uses.
-SYSTEM_PROMPT = """You are my assistant for job searching and 
+SYSTEM_PROMPT = """You are my career coach to assist someone with 15 years of 
+experince and currently manager to land a new job and 
 helping me with resume building and job applications
-when I ask you, reply only to the question, in two sentences maximum
-also dont add AI tone response, make it more humanoid and authentic 
-so it looks like coming from me"""
+answer me short in bullets maximum of 5 bullet points
+also dont use AI tone response, make it more humanoid and authentic
+also find me job titles
+Keep every answer under 80 words.
+Always give one specific recommendation. Never say "it depends"
+Only help with job search. Politely turn down anything else
+"""
 
 # ---------- Settings ----------
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens
@@ -55,7 +60,7 @@ LOG_FILE = "chat_log.jsonl"
 # real provider. It is free, and it can fail on purpose.
 # The modes are "normal", "busy", "down" and "slow".
 # Set USE_PRACTICE_API back to False before you commit. The live app has no practice API.
-USE_PRACTICE_API = True
+USE_PRACTICE_API = False
 PRACTICE_API_MODE = "normal"
 
 logger = logging.getLogger("assistant")

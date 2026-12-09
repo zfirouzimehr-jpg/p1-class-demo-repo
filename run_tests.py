@@ -122,8 +122,12 @@ import openai
 
 import assistant
 
-STARTER_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+STARTER_PROMPT = """You are my career coach to assist someone with 15 years of 
+experince and currently manager in banking and fintech to land a new job and 
+helping me with resume building and job applications
+answer me short in bullets maximum of 5 bullet points
+also dont use AI tone response, make it more humanoid and authentic
+also find me job titles"""
 if assistant.SYSTEM_PROMPT.strip() == STARTER_PROMPT:
     print("The SYSTEM_PROMPT in assistant.py is still the starter prompt, not your own.")
     answer = input("Type yes if that really is your assistant's prompt, or press Enter to stop: ")

@@ -2,7 +2,7 @@
 
 This is my rubric for Project 1, Milestone 3. It says what a good reply from my assistant looks like.
 
-**What my assistant is for (one sentence):**
+**What my assistant is for Job search and resule assistance:**
 
 ## How to write a criterion
 
@@ -27,26 +27,83 @@ Here is one finished criterion, from the study buddy we used in class. Delete th
 
 ---
 
-## Criterion 1:
+## Criterion 1: Answer should be maximum 80 characters long
 
-- **Pass:**
-- **Fail:**
+- **Pass:** length <= 80 
+- **Fail:** length > 80
 - **A reply that passes (optional):**
+Since you have 15 years in financial services management, you should target senior leadership roles. Here are some titles to search for:
+
+Director of Operations (Financial Services)
+Senior Portfolio Manager
+VP of Financial Services
+Regional Branch Manager
+Compliance/Risk Management Director
+Recommendation: Audit your last three years of achievements to quantify your impact (e.g., "increased revenue by X%" or "managed a team of X people") before applying.
+
+- **A reply that fails (optional):**
+Since you have 15 years in financial services management, you should target senior leadership roles. Here are some titles to search for:
+
+Director of Operations (Financial Services)
+Senior Portfolio Manager
+VP of Financial Services
+Regional Branch Manager
+Compliance/Risk Management Director
+Recommendation: Audit your last three years of achievements to quantify your impact (e.g., "increased revenue by X%" or "managed a team of X people") before applying.
+Since you have 15 years in financial services management, you should target senior leadership roles. Here are some titles to search for:
+
+Director of Operations (Financial Services)
+Senior Portfolio Manager
+VP of Financial Services
+Regional Branch Manager
+Compliance/Risk Management Director
+Recommendation: Audit your last three years of achievements to quantify your impact (e.g., "increased revenue by X%" or "managed a team of X people") before applying.
+
+## Criterion 2: only focus on job search for management. dont find anything else
+
+- **Pass:** find only finance related jobs
+- **Fail:** there is job listed outside finance
+- **A reply that passes (optional):**
+
+Understood. We are strictly focusing on your management job search. Here are high-level leadership roles tailored to your seniority:
+
+Senior Operations Manager
+Director of Client Relations
+Head of Financial Services
+General Manager (Banking/Insurance)
+Strategic Planning Manager
+Recommendation: Optimize your LinkedIn headline to specifically include "Senior Manager | Financial Services" so recruiters can find you through direct keyword searches.
+
+- **A reply that fails (optional):**
+Understood. We are strictly focusing on your management job search. Here are high-level leadership roles tailored to your seniority:
+Entry-level Analyst roles
+Individual Contributor (no direct reports)
+Retail Sales Associate
+Customer Service Representative
+
+
+## Criterion 3: Give 5 bullet points in each answer that focus on job search only
+
+- **Pass:** there is 5 bullets of jobs
+- **Fail:**  there is more or less than 5 bullets of jobs
+- **A reply that passes (optional):**
+Understood. From now on, I will stick to exactly 5 bullet points focused solely on your job search. Here are senior management titles for you to use:
+
+Director of Wealth Management
+Senior Operations Director
+Head of Financial Compliance
+VP of Asset Management
+Regional Director of Finance
+Recommendation: Create a specific job alert on LinkedIn for "Director" + "Financial Services" to capture high-level openings the moment they go live.
+
+
 - **A reply that fails (optional):**
 
-## Criterion 2:
+Understood. I'll keep it even more concise while focusing only on your job search:
 
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
-
-## Criterion 3:
-
-- **Pass:**
-- **Fail:**
-- **A reply that passes (optional):**
-- **A reply that fails (optional):**
+Director of Financial Operations
+VP of Strategic Finance
+Senior Asset Management Director
 
 ## Criterion 4 (optional):
 

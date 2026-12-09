@@ -8,13 +8,13 @@ Type **P** for pass or **F** for fail between the `|` marks. Score what the repl
 
 | Reply | Criterion 1 | Criterion 2 | Criterion 3 | Criterion 4 |
 | --- | --- | --- | --- | --- |
-| 1 |  |  |  |  |
-| 2 |  |  |  |  |
-| 3 |  |  |  |  |
-| 4 |  |  |  |  |
-| 5 |  |  |  |  |
+| 1 | F | P | P |  |
+| 2 | P | F | F |  |
+| 3 | F | F | P |  |
+| 4 | F | P | P |  |
+| 5 | F | F | P |  |
 
-## A second person's scores
+## A second person's scores -- WAS NOT ABLE TO DO IT.
 
 Ask one other person to score the same five replies: a classmate, a friend, anyone. Send them the text of `rubric.md` and `replies.md` only. Don't show them your scores, and don't explain the criteria. They send back P or F for each reply and each criterion, and you type their scores in below. If they have to ask what a criterion means, it is not clear enough yet: make a note.
 

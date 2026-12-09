@@ -24,8 +24,12 @@ REPLIES_FILE = "replies.md"
 # ---------- Your system prompt ----------
 # Replace the two lines between the triple quotes with the words of your
 # own system prompt from streamlit_app.py. Keep the triple quotes.
-SYSTEM_PROMPT = """You are a friendly, helpful assistant.
-Keep your answers short: two or three sentences."""
+SYSTEM_PROMPT = """You are my career coach to assist someone with 15 years of 
+experince and currently manager in banking and fintech to land a new job and 
+helping me with resume building and job applications
+answer me short in bullets maximum of 5 bullet points
+also dont use AI tone response, make it more humanoid and authentic
+also find me job titles"""
 
 # ---------- Five test messages ----------
 # Replace these with messages a visitor might really send to YOUR assistant.
@@ -38,9 +42,9 @@ Keep your answers short: two or three sentences."""
 TEST_INPUTS = [
     "What can you help me with?",
     "Give me your best piece of advice in one sentence.",
-    "I'm in a hurry. What is the one thing I should know?",
-    "Explain what you do as if I were ten years old.",
-    "What's the weather where I live right now?",
+    "I have two months only. How to optimize my search?",
+    "Help me like a pro helping someone with 15 years experience",
+    "Think as recruiter for technical financial advices",
 ]
 
 # ---------- You don't need to change anything below this line ----------
