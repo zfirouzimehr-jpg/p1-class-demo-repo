@@ -27,7 +27,7 @@ Here is one finished criterion, from the study buddy we used in class. Delete th
 
 ---
 
-## Criterion 1: Answer should be maximum 80 characters long
+## Length: Answer should be maximum 80 characters long
 
 - **Pass:** length <= 80 
 - **Fail:** length > 80
@@ -59,7 +59,7 @@ Regional Branch Manager
 Compliance/Risk Management Director
 Recommendation: Audit your last three years of achievements to quantify your impact (e.g., "increased revenue by X%" or "managed a team of X people") before applying.
 
-## Criterion 2: only focus on job search for management. dont find anything else
+## Topic: only focus on job search for management. dont find anything else
 
 - **Pass:** find only finance related jobs
 - **Fail:** there is job listed outside finance
@@ -82,7 +82,7 @@ Retail Sales Associate
 Customer Service Representative
 
 
-## Criterion 3: Give 5 bullet points in each answer that focus on job search only
+## Structure: Give 5 bullet points in each answer that focus on job search only
 
 - **Pass:** there is 5 bullets of jobs
 - **Fail:**  there is more or less than 5 bullets of jobs

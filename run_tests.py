@@ -22,9 +22,9 @@ import time
 # order. One name on each line, inside quote marks, with a comma after it.
 # Three or four names. Delete the lines you don't need.
 CRITERIA = [
-    "criterion 1",
-    "criterion 2",
-    "criterion 3",
+    "Length",
+    "Topic",
+    "Structure",
 ]
 
 # ---------- You don't need to change anything below this line ----------

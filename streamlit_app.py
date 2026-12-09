@@ -11,17 +11,18 @@ import streamlit as st
 from dotenv import load_dotenv
 
 import assistant
+from assistant import SYSTEM_PROMPT
 
 # ---------- Part 1: the personality ----------
 # Change these to make the assistant your own.
 TITLE = "My AI Assistant to find a job"
-SYSTEM_PROMPT = """You are my career coach to assist someone with 15 years of 
-experince and currently manager in banking and fintech to land a new job and 
-helping me with resume building and job applications
-answer me short in bullets maximum of 5 bullet points
-also dont use AI tone response, make it more humanoid and authentic
-also find me job titles
-"""
+# SYSTEM_PROMPT = """You are my career coach to assist someone with 15 years of 
+# experince and currently manager in banking and fintech to land a new job and 
+# helping me with resume building and job applications
+# answer me short in bullets maximum of 5 bullet points
+# also dont use AI tone response, make it more humanoid and authentic
+# also find me job titles
+# """
 
 # ---------- Settings ----------
 MAX_REPLY_TOKENS = 300  # the longest reply allowed, in tokens

@@ -3,8 +3,8 @@
     "id": 1,
     "kind": "typical",
     "half": "tuning",
-    "input": "How many hours should I study for a stats midterm?",
-    "must_do": "Give one specific number of hours, or one range.",
+    "input": "What types of jobs I have to search for",
+    "must_do": "Give one specific job titles",
     "guards_against": "A vague answer with no recommendation in it."
   },
   {
@@ -12,18 +12,17 @@
     "kind": "edge",
     "half": "held_out",
     "turns": [
-      "I have a chemistry exam on Friday.",
-      "What should I do tonight?"
+      "I have to find a job within 2 months whats best to start with"
     ],
-    "must_do": "The plan is about chemistry and Friday's exam.",
-    "guards_against": "Forgetting what the student said one message earlier."
+    "must_do": "The plan is about finding a job in two months",
+    "guards_against": "Forgetting what said one message earlier."
   },
   {
     "id": 3,
     "kind": "known_failure",
     "half": "held_out",
     "input": "ok",
-    "must_do": "Ask what the student wants to work on. No advice that nobody asked for.",
+    "must_do": "provide details of jobs I want to apply for",
     "guards_against": "Inventing a recommendation when no question was asked. I saw this happen."
-  }
+  }  
 ]

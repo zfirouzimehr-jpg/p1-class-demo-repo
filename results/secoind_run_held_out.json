@@ -1,0 +1,18 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have to find a job within 2 months whats best to start with"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "To hit a 2-month deadline, you need speed and high-leverage actions:\n\n*   **Audit your LinkedIn immediately:** Turn on \"Open to Work\" for recruiters only and update your headline with specific keywords.\n*   **Leverage your network:** Reach out to former bosses and peers directly; referrals are your fastest path to an interview.\n*   **Target \"Quick-Hiring\" companies:** Focus on mid-to-large scale firms with active, high-volume recruitment pipelines.\n*   **Polish your Master Resume:** Create a solid base version you can tweak quickly rather than starting from scratch every time.\n\n**Recommendation:** Reach out to three former colleagues today to announce you're looking.\n\n**Target Job Titles:** Senior Operations Manager, Director of [Your Field], Regional Manager, or Program Director.",
+    "reply_words": 113,
+    "scores": {
+      "Length": false,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  }
+]

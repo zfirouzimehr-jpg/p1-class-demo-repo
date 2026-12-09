@@ -1,0 +1,32 @@
+[
+  {
+    "id": 2,
+    "kind": "edge",
+    "turns": [
+      "I have to find a job within 2 months whats best to start with"
+    ],
+    "must_do": "The plan is about finding a job in two months",
+    "reply": "Since we are on a tight clock, focus on these immediate steps:\n\n*   **Audit your LinkedIn:** Update your headline and \"About\" section to reflect your management expertise.\n*   **Target your \"Low-Hanging Fruit\":** Reach out to three former colleagues or bosses today to let them know you're looking.\n*   **Curate a Master Resume:** Get your 15 years of wins documented so we can quickly tailor it for specific roles.\n*   **Set Daily Application Quotas:** Aim for 5 high-quality, tailored applications per day.\n\n**Job Titles to target:** Senior Operations Manager, Director of [Your Department], Program Manager, or General Manager.\n\n**Specific Recommendation:** Reach out to your immediate professional network today; referrals are the fastest way to bypass the resume black hole.",
+    "reply_words": 118,
+    "scores": {
+      "Length": false,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  },
+  {
+    "id": 3,
+    "kind": "known_failure",
+    "input": "ok",
+    "must_do": "provide details of jobs I want to apply for",
+    "reply": "Got it. I’m ready to get to work. Since you have 15 years of experience and management background, we need to focus on high-level impact rather than just listing tasks.\n\nHere is how I’ll help:\n*   Audit your resume for executive presence.\n*   Optimize your LinkedIn for headhunters.\n*   Identify high-level job titles.\n*   Refine your application strategy.\n*   Prep you for leadership interviews.\n\n**One specific recommendation:** Send me your current job title and industry right now so I can give you a tailored list of target roles.",
+    "reply_words": 88,
+    "scores": {
+      "Length": false,
+      "Topic": true,
+      "Structure": true
+    },
+    "note": ""
+  }
+]
